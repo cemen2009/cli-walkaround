@@ -1,0 +1,17 @@
+[project]
+name = "cli-walkaround"
+version = "0.1.0"
+description = "A note takin CLI tool made via Click package"
+authors = [
+    {name = "Oleksii Oleksiichuk",email = "frodo.work@gmail.com"}
+]
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = [
+    "click (>=8.3.1,<9.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
